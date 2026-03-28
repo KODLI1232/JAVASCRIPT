@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays TODO LIST</title>
+</head>
+<body>
+     <p> Todo List</p>
+    <input placeholder="Todo name" class="js-input"/>
+    <button class="js-btn" onclick="addTodo()">ADD</button>
+    
+    <div class="js-todos"></div>
+
+    <script>
+
+        const todoArray = ['KSK','TSK','DSK','CSK'];
+
+        displayTodo();
+
+        function displayTodo(){
+            let todoElements='';
+
+        for(let i=0;i<todoArray.length;i++){
+         const item = todoArray[i];
+         const html = `<p>${item}</p>`;
+
+         todoElements=todoElements + html;
+        }
+
+        console.log(todoElements);
+
+        document.querySelector('.js-todos').innerHTML=todoElements;
+        }
+        
+
+        function addTodo(){
+            const inputArray=document.querySelector('.js-input');
+            
+            const inputValue=inputArray.value;
+            console.log(inputValue);
+
+            todoArray.push(inputValue);
+            console.log(todoArray);
+
+            displayTodo();
+
+            inputArray.value="";
+        }
+    </script>
+</body>
+</html>

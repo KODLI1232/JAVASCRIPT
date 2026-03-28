@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBJECTS</title>
+</head>
+<body>
+    
+
+    <script>
+
+      /*  const food={
+            name:'Paneer',
+            price:250
+        };
+        console.log(food);
+
+        // to access property values
+
+        console.log(food.name);
+        console.log(food.price);
+
+        // to change property value
+
+        food.name='Paneer Biriyani';
+        food.price=280;
+        console.log(food);
+
+        // we can add property 
+
+        food.newProperty='newValue';
+      //  newProperty=color;
+        console.log(food);
+
+        // if we want to delete property
+
+        delete food.newProperty;
+        console.log(food);
+
+        console.log(food['name']);  // bracket notation
+
+            const cloth={
+            name:'Shirt',
+            price:350
+        }
+
+        console.log(cloth);
+        console.log(cloth.name);
+        console.log(cloth.price);
+
+        console.log(cloth['name']);
+
+        cloth['name']="T-Shirt";
+        console.log(cloth);
+
+        console.log(cloth['name-price']);
+
+        cloth.color='white';
+        console.log(cloth);
+
+        */
+
+
+        // Nested object
+
+
+        const food={
+            name:'Paneer',
+            price:250,
+            brands:{
+                brand1:'INDG'
+            },
+            fun:function function1(){
+                console.log("function inside object");
+            },
+
+            fun1(){
+                console.log("Other form of function inside object in simpleset way");
+            }
+        };
+
+        console.log(food);
+        console.log(food.brands.brand1);
+
+        // accessing function
+
+        food.fun();
+        food.fun1();
+
+        // typeOf
+
+        console.log(typeof food);
+        console.log(typeof food.fun1);
+
+        console.log(typeof console);  // output: object
+
+        console.log(typeof console.log);  // output: function
+    </script>
+
+
+</body>
+</html>

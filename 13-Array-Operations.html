@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Operations</title>
+</head>
+<body>
+    <h2>Array Operations</h2>
+
+    <script>
+
+        // const array=[1,2,3];
+        // array.push(15);         // adds values at end
+        // array.unshift(100);     // adds values at front
+
+        // array.splice(0,1);      // remove using index
+        // array.pop();            // deletes value from end
+        // array.shift()         // deletes from front
+      
+        //  array[1]=23;          updates index value
+
+        //  array.splice(1,1,69);   // updates indexvalue-> index ,how many values,updatedvalue
+        //    array.splice(1,2,69,99);  //  updates indexvalue-> index ,how many values,updatedvalue
+
+        //    const array=[1,2,3,4];
+
+        //   console.log(array.includes(4));  // checks whether value is in the array
+
+        //   console.log(array.indexOf(10));      // return the index of element
+                                                // if value is not present returns -1
+
+        // const array=[1,2,3,4];
+        // const array1=[1,2,3];
+
+        // array2=array.concat(array1);
+        // console.log(array2);
+
+       // console.log(array.concat(array1));
+
+    //   const array=[1,2,3,4];
+
+    //  console.log(array.join(','));  // seperates elements by anthing like , . * & 
+
+    // const sum=array.join('+');
+    // console.log(eval(sum));
+
+    // const array1=[1,2,3,4];
+
+    // const subract=array.join('-');
+    // console.log(eval(subract));
+
+    // const array2=[1,2,3,4];
+
+    // const multiply=array.join('*');
+    // console.log(eval(multiply));   // eval()- evalutes the given  array operation 
+
+    // const array=[1,2,3,4];
+
+    // const array1=array;
+
+    // array.push(20);   // if we add this value to array , the same value is updated in array1 to. so if we don't want to update in  array1 , we have to use slice() method , example is guven below
+
+    // console.log(array);
+    // console.log(array1);
+
+    /*
+    const array=[1,2,3,4];
+
+    const array1=array.slice();  // only updates in array only .
+
+    array.push(20);
+
+    console.log(array);
+    console.log(array1);
+
+    */
+    
+    /*
+    const array=[1,2,3,4];
+
+    const [a,b,c,d]=array;
+
+    console.log(a);
+    console.log(b);
+    console.log(c);
+    console.log(d);
+          */
+
+        /*
+    const array=[1,2,3,4];
+
+    const [a, ,c,d]=array; // if we want to skip any value use this 
+
+    console.log(a);
+    
+    console.log(c);
+    console.log(d);
+
+    */
+
+    const array=[1,2,3,4];
+
+    const [a, ...b]=array; // here it stores 1 value to a , other values 2,3,4 stores into b, creates a new array for b
+
+    console.log(a);
+    console.log(b);
+    
+
+    </script>
+</body>
+</html>

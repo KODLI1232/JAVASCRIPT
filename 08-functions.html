@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        function Calculate(){
+            console.log('hello');
+            console.log(13+15);
+        }
+
+        Calculate();
+        
+        // function with parameter
+
+        function calculate(parameter){
+            console.log(parameter * 0.1);
+        }
+        calculate(1000);
+
+        // function with return statement
+
+        function add(a,b){
+            return a+b;
+        }
+
+        let result=add(5,10);
+        console.log(result);
+
+
+        // function with parameters
+
+        function calculate(cost,tax=0.1){
+            console.log(tax);
+            console.log(cost*tax);
+        }
+
+        calculate(2000,0.1);
+        calculate(5000);
+
+
+        function greet(){
+            console.log("Hello");
+        }
+
+        greet();
+
+
+        function greet1(name='there'){
+            console.log(`Hello ${name} !`);
+        }
+
+        greet1('KSK');
+        greet1('TSK');
+
+        greet1();
+
+        function convertToFahrenheit(celsius){
+            var calc= `Fahrenheit of ${celsius} is = (${(celsius * 9/5)+32})`
+            console.log(calc);
+        }
+
+        convertToFahrenheit(37);
+        convertToFahrenheit(35);
+
+        function convertToCelsius(Fahrenheit){
+            var calc= `Celsius of ${Fahrenheit} is = (${(Fahrenheit - 32)*5/9})`
+            console.log(calc);
+        }
+
+        convertToCelsius(98);
+        convertToCelsius(92);
+
+
+       
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON & Local Storage</title>
+</head>
+<body>
+
+    <script>
+    const food={
+            name:'Paneer',
+            price:250,
+            brands:{
+                brand1:'INDG'
+            },
+            fun:function function1(){
+                console.log("function inside object");
+            },
+
+            fun1(){
+                console.log("Other form of function inside object in simpleset way");
+            }
+        };
+
+        // To convert JavaScript object to JSON we use 'stringify()'
+        
+        console.log(JSON.stringify(food));  // functions won't be printed 
+        
+        console.log(typeof JSON.stringify(food));  // JSON DataType is String
+
+
+        const jsonString =JSON.stringify(food);
+
+        // To convert JSON object to JavaScript we use 'parse()'
+         console.log( JSON.parse(jsonString));
+
+         // LOCAL STORAGE - Buit-IN  Object
+
+         // localStorage in JavaScript is a web storage API that allows websites to store data persistently in a user's browser. 
+         // Data stored with localStorage remains available even after the browser is closed or the page is refreshed,
+         // making it ideal for saving user preferences, form data, or application state across sessions. 
+
+         // To add data to localStorage we use localStorage.setItem()
+         // To retrive data from localStorage we use localStorage.getItem()
+
+         // In LocalStorage we only store string type of data
+
+         
+
+
+     </script>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVENT LISTENER</title>
+</head>
+<body>
+    <button class="btn">Click</button>
+
+    <script>
+
+        /*
+
+      //   addEventListener - 
+
+        const buttonElement=document.body.querySelector(".btn");
+
+        buttonElement.addEventListener('click',()=>{
+            console.log("Hello KSK");
+        });
+
+        buttonElement.addEventListener('click',()=>{   // we can execute multiple event listener
+            console.log("Hello TSK");
+        });
+
+        */
+
+        // REMOVE EVENT LISTENER  
+
+        // to remove event , here we created a object and we are trying to remove that event when we click the button
+
+        const event1 = () => {
+            console.log("HELLO KSK")
+        }
+
+        const buttonElement1=document.body.querySelector(".btn");
+
+        buttonElement1.addEventListener('click',event1);
+
+        buttonElement1.removeEventListener('click',event1);
+
+        buttonElement1.addEventListener('click',()=>{   // we can execute multiple event listener
+            console.log("Hello TSK");
+        });
+
+
+    </script>
+</body>
+</html>

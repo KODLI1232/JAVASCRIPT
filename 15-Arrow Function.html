@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARROW FUNCTIONS</title>
+</head>
+<body>
+    <script>
+
+        function greet(){
+            console.log('Hello');
+        }
+
+        greet();
+
+        const variable=function greet(){   // ananymous finction
+            console.log('Hello');
+        }
+
+        greet();
+
+        // ARROW FUNCTIONS
+
+        const greet1=()=>{
+            console.log('HELLO KSK');
+        };
+
+        greet1();
+
+        // arrow function with parameters
+
+        const greet2=(a,b)=>{  // this are also called shortcut function
+            return a+b;
+        };
+
+        const result=greet2(10,10);
+
+        console.log(result);
+       
+        // example for shortcuut function
+        
+        const num=()=>2+5;
+        console.log(num());
+
+        // arrow functions in objects
+
+        const obj={   // normal how we create function
+            fun:function(){
+                console.log('HELLO TSK from OBJECT using normal function')
+            },
+        };
+
+        // console.log(obj.fun());  // this will print undefined
+
+        obj.fun();
+
+        // to create arrow function in objects
+
+        const obj1={
+            fun1:()=>{
+
+                console.log('Hello  by using arrow function');
+
+            },
+        };
+
+        obj1.fun1();
+
+        // using arrow functions in advanced functions
+
+        const array=[1,2,3,4];
+
+        array.forEach((item)=>{
+            console.log(item);
+        });
+
+        // Arrow Function with map() - method
+
+        const array1=[1,2,3,4];
+
+        const multiple=array1.map((item)=>{
+            return item * 2;
+        });
+
+        console.log(multiple);
+
+        // arrow function reduce
+
+        const array2=[1,2,3,4];
+        const total=array2.reduce((a,b)=>a+b,0);
+        console.log(total);
+
+        // arrow functions with filter
+
+        const array3=[1,2,3,4];
+        const even=array3.filter(n=>n%2==0);  // when we have only 1 parameter we can omit paranthesis
+        console.log(even);
+
+       // arrow function with objects
+
+       const users=[
+        {name:'KSK',age:23,active:true},
+        {name:'TSK',age:24,active:true},
+        {name:'CSK',age:23,active:false}
+       ];
+
+       const activeMembers=users.filter(users=>users.active && users.age>18);
+
+       console.log(activeMembers);
+
+
+    </script>
+</body>
+</html>

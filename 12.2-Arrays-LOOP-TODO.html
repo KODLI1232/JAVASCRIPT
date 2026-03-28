@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays TODO LIST</title>
+    <link rel="stylesheet" href="12.2.1-style.css" />
+</head>
+<body>
+     <p> Todo List</p>
+    <input placeholder="Todo name" class="js-input"/>
+    <input type="date" class="js-date"/>
+    <button class="js-btn add-todo-button" onclick="addTodo()">ADD</button>
+    
+    <div class="js-todos"></div>
+
+    <script>
+
+        const todoArray = [
+            {
+                name:  'KSK',
+                dueDate:'2026-03-26'
+            },
+
+            {   name:  'KSK',
+                dueDate:'2026-03-26'
+            }
+        ];
+
+        displayTodo();
+
+        function displayTodo(){
+            let todoElements='';
+
+        for(let i=0;i<todoArray.length;i++){
+         const itemObject = todoArray[i];
+
+        //  const name=itemObject.name;
+        //  const dueDate=itemObject.dueDate;
+
+         const {name,dueDate}=itemObject;  // destructuring
+
+         const html = `<p>
+                            ${name} ${dueDate}
+
+                            <button onclick="
+                                todoArray.splice(${i},1);
+                                displayTodo();
+                            "   class="delete-todo-button">DELETE</button>
+                            
+                        </p>`;
+
+         todoElements=todoElements + html;
+        }
+
+        console.log(todoElements);
+
+        document.querySelector('.js-todos').innerHTML=todoElements;
+        }
+        
+
+        function addTodo(){
+            const inputArray=document.querySelector('.js-input');
+            
+            const dateElement=document.querySelector('.js-date');
+
+            const inputValue=inputArray.value;
+            const dateValue = dateElement.value;
+
+            todoArray.push({name:inputValue,dueDate:dateValue});
+
+            console.log(todoArray);
+
+            displayTodo();
+
+            inputArray.value="";
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays</title>
+</head>
+<body>
+    <!-- 
+     Arrays are another type of values
+     represents set of values
+    -->
+
+    <script>
+
+        const myArray=[10,20,30];
+        console.log(myArray);
+
+        console.log( myArray[0]);   // to access array values
+
+        console.log(myArray.lastIndexOf(30));
+
+        console.log(myArray[1]=100); // to replace array values using index
+
+        console.log(myArray);
+
+        const arrNum=[10,'hello',15,23];  // we can store strings also
+        console.log(arrNum);
+
+        const arrNum1=[10,'hello',15,{name:'KSK'},[1,12,24]];  // in Array we can also store objects
+        console.log(arrNum1);
+
+        console.log(typeof [1,2]);   // output: object
+                                    //  we can see that array is an object,but array is a special type of object
+
+        console.log(Array.isArray([1,2]));    // true
+
+        console.log(myArray.length);  // returns length of array
+        console.log(arrNum.length);
+        console.log(arrNum1.length);
+
+        myArray.push(23);   // by using push()- method we can add values to array
+        console.log(myArray);
+
+        myArray.splice(0,2)  // helps to remove values , to remove we need to specify index,and number of positions to remove values
+        console.log(myArray);
+
+        console.log(myArray.sort());  // sorts an array
+
+        const numbers = [1, 2, 3, 4, 5, 6];
+        console.log(numbers.filter(n=>n%2===0));
+
+    </script>
+
+</body>
+</html>

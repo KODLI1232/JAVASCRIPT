@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body>
+
+    <button onclick="clicked">Click me!</button>
+
+    <button class="js-button">follow</button>
+    
+    <script>
+
+     
+
+        /*
+
+   // DOM-built-in object
+
+//    const product={
+//     name:'shirt',
+//     price:520,
+
+//     rating:{
+//         stars:3.5
+//     },
+
+//     fun(){
+//         console.log("function inside object");
+//     },
+
+//    };
+
+//      document.body.innerHTML='hello';
+
+//      document.title='KSK-DOM';
+
+    //     console.log(document.title);
+    //     console.log(document.body);
+    //     console.log(typeof document.body);
+    //     console.log(typeof document.title);
+
+    //  //   document.body.innerHTML='hello';
+
+    //     document.body.innerHTML='<button>Subscribed</button>';
+
+    */
+     
+    console.log( document.querySelector('body'));
+    console.log( document.querySelector('button'));
+ //   console.log( document.querySelector('body').innerHTML);
+
+   // console.log( document.querySelector('button').innerHTML='clicked');
+    console.log( document.querySelector('.js-button').innerHTML='following');
+    
+ const buttonElement=document.querySelector('button');
+ console.log(buttonElement);
+
+ buttonElement.innerHTML="doubleclicked";
+    </script>
+
+</body>
+</html>

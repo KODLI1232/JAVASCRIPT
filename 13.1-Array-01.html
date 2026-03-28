@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays 01</title>
+</head>
+<body>
+
+    <script>
+    
+    /*
+    const array=[1,2,3,4,5];
+
+    for(let i=0;i<array.length;i++){
+        console.log(array[i]);
+    }
+        */
+        // FOR EACH
+
+        /*
+        const array=[1,2,3,4,5];
+
+        function iterate(i){
+            console.log(i);
+        }
+
+        array.forEach(iterate);
+        */
+
+        /*
+        const array=[1,2,3,4,5];
+
+        function iterate(i,index){
+            console.log(index + ":" + i);
+        }
+
+        array.forEach(iterate);
+
+        */
+
+        /*
+        const array=[1,2,3,4,5];
+
+        array.forEach(function iterate(i,index){   // we can write function inside forEach() method
+            console.log(index + ":" + i);
+        });
+
+        */
+
+        /*
+        const array=[1,2,3,4,5];
+
+        const multiple=[];
+
+        array.forEach(function(item){
+            multiple.push(item * 10);
+        });
+
+        console.log(multiple);
+
+        */
+
+        /*
+        const array=[1,2,3,4,5];
+
+        const multiple=array.map(function(item){
+            return item * 10;
+        });
+
+        console.log(multiple);
+
+        */
+        
+        /*
+        const array=[1,2,3,4,5,6];
+
+        const evenNum=array.filter(function(item){
+            return item % 2 ===0;   // filters even numbers
+        });
+
+        console.log(evenNum);
+
+        */
+
+        /*
+
+        const array=[1,2,3,4,5,6];
+
+        const oddNum=array.filter(function(item){
+            return item % 2 !==0;   // filters odd numbers
+        });
+
+        console.log(oddNum);
+    
+        */
+
+        /*
+        const array=[1,2,3,4,5,6];
+
+        let sum=0;
+
+        for(let i=0;i<array.length;i++){
+            sum=sum+array[i];
+        }
+
+        console.log(sum);
+
+        */
+
+        // Reduce Method
+
+        const array1=[1,2,3,4,5,6];
+
+        const total= array1.reduce(function(sum,num){       // function(accmulator,)
+            return sum+num;
+        },0);
+
+        console.log(total);
+
+
+    </script>
+
+</body>
+</html>
